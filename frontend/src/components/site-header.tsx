@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Menu, Phone } from "lucide-react";
+import { ArrowUpRight, Phone } from "lucide-react";
 import { whatsappUrl } from "@/data/site";
+import { MobileNavigation } from "@/components/mobile-navigation";
 
 const links = [
   ["Land", "/land"],
@@ -24,14 +25,7 @@ export function SiteHeader() {
           <a className="button button-small button-outline" href="#contact-form"><Phone size={16} /> Book a site visit</a>
           <a className="button button-small button-orange" href={whatsappUrl()} target="_blank" rel="noreferrer">WhatsApp <ArrowUpRight size={16} /></a>
         </div>
-        <details className="mobile-menu">
-          <summary aria-label="Open navigation menu"><Menu size={22} /></summary>
-          <nav aria-label="Mobile navigation">
-            {links.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
-            <a href="#contact-form">Book a site visit</a>
-            <a href={whatsappUrl()} target="_blank" rel="noreferrer">WhatsApp</a>
-          </nav>
-        </details>
+        <MobileNavigation />
       </div>
     </header>
   );
