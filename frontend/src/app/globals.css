@@ -329,3 +329,21 @@ h3 { font-size: 21px; font-weight: 700; }
   .mobile-menu nav > a:not(:nth-last-child(-n + 2)):active::after,
   .mobile-menu nav > a:not(:nth-last-child(-n + 2)):focus::after { transform: scaleX(1); }
 }
+
+/* Improve readability for compact copy and labels */
+.eyebrow { font-size: 11px; }
+.photo-placeholder, .status-tag, .land-location, .land-caption,
+.hero-art-label, .hero-coordinate, .hero-scroll, .step-index,
+.service-image-credit, .service-page-credit, .gallery-label, .gallery-count,
+.hero-plot-location { font-size: 11px; }
+.land-size, .why-points p, .hero-plot-card p, .hero-plot-card > a { font-size: 12px; }
+.desktop-nav a, .nav-actions a, .text-link, .service-list li { font-size: 13px; }
+.footer-column a, .footer-column span, .footer-brand-block p { font-size: 12px; }
+@media (max-width: 767px) {
+  .eyebrow { font-size: 11px; }
+  .hero-copy > p, .page-hero-inner > div:first-child > p,
+  .service-copy > p, .contact-details > p { font-size: 14px; }
+  .step-card p, .why-points p, .land-size { font-size: 12px; }
+  .land-caption, .gallery-label, .gallery-count { font-size: 11px; }
+  .footer-column a, .footer-column span { font-size: 12px; }
+}
